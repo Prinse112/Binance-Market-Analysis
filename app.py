@@ -201,7 +201,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.title("📊 Crypto Market Monitor")
+st.title("📊 Sharjeel Prime Market Monitor")
 st.caption("Advanced educational market analysis · Binance public data · No trading or account connection")
 
 with st.sidebar:
