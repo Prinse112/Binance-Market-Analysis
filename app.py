@@ -7,7 +7,7 @@ import requests
 import streamlit as st
 
 st.set_page_config(
-    page_title="Crypto Market Monitor",
+    page_title="Sharjeel Prime Market Monitor",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded",
