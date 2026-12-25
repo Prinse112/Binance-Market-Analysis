@@ -13,7 +13,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-BASE_URL = "https://api.binance.com"
+BASE_URL = "https://data-api.binance.vision"
 ASSETS = {
     "BTC": "BTCUSDT",
     "ETH": "ETHUSDT",
