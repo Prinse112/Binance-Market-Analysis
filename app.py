@@ -22,6 +22,7 @@ ASSETS = {
     "XRP": "XRPUSDT",
     "ZEC": "ZECUSDT",
     "INIT": "INITUSDT",
+    "MIRA": "MIRAUSDT",
 }
 TIMEFRAMES = {"15m": "15m", "1h": "1h", "4h": "4h", "1d": "1d"}
 INTERVAL_MS = {"15m": 900_000, "1h": 3_600_000, "4h": 14_400_000, "1d": 86_400_000}
